@@ -1,0 +1,20 @@
+= TRABAJO INFORMATICA
+==Índice
+===1.Análisis del documento .csv
+  **VÉASE IMÁGEN**
+(https://user-images.githubusercontent.com/131274993/236417603-cc680900-965f-44ab-804a-f997526e08cc.png)
+====En primer lugar nos fijamos en como está estructurado el documento.
+  La información que más nos va a ayudar está en las primeras filas(morado).
+  En primero lugar en la fila 4 vemos que hay 25 comas y ningún texto, esto indica que es una fila separadora que nos indica el número de columnas que 
+  ocupa a través de las comas. Cada coma es una columna. Por ejemplo, en la fila 5 la primera columna es ocupada por el título y las 24 restantes 
+  por los meses del año 2021-2022 y en las filas 1 y 2 hay dos títulos y 23 comas.(subrayado amarillo). Nos será de utilidad el uso de un vector de 
+  estructuras para localizar las energías que se quieres consultar o modificar.
+  ====Los datos:
+  Todos los datos de cada columna ,excepto el título, se encuentran entre **"** esto quiere decir que podemos diferenciar el título de los datos por **,"**(rosa) y una vez 
+  estemos entre los datos estos están separados por **","**(rojo).Nos lleva a plantearnos el uso de una cadena de caracteres para diferenciar 
+  datos y filas. 
+
+===2.Planteamiento de estructura
+
+
+
