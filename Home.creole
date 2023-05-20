@@ -15,6 +15,11 @@
   datos y filas. 
 
 ===2.Planteamiento de estructura
+   La principal función de nuestra estructura será almacenar las filas del archivo .csv en un vector de estructuras, donde cada coordenada corresponderá 
+   a una una fila del documento. Utilizamos typedef para hacer mas simple el manejo de la misma. Dentro de la estructura en sí tendremos una variable 
+   tipo char en la forma de una cadena de caracteres que sea de una dimensión lo suficientemente grande para poder almacenar todos los caracteres de cada 
+   fila.
+
 
 
 
