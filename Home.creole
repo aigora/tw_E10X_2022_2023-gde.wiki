@@ -14,12 +14,19 @@
   estemos entre los datos estos están separados por **","**(rojo).Nos lleva a plantearnos el uso de una cadena de caracteres para diferenciar 
   datos y filas. 
 
-===2.Planteamiento de estructura
+===2.Planteamiento de estructura.
    La principal función de nuestra estructura será almacenar las filas del archivo .csv en un vector de estructuras, donde cada coordenada corresponderá 
    a una una fila del documento. Utilizamos typedef para hacer mas simple el manejo de la misma. Dentro de la estructura en sí tendremos una variable 
    tipo char en la forma de una cadena de caracteres que sea de una dimensión lo suficientemente grande para poder almacenar todos los caracteres de cada 
    fila.
 
+===3.Las distintas fuciones.
+====Función del cálculo de la moda.
+En la función del calculo de la función moda, se pretende llevar a cabo la comparación de los datos que se quieren consultar. Con eso es posible ver la energía que mas se ha sido usada de las pedidas en que mes y en que año. Se lleva a cabo mediante una función de paso por referencia.
+ 
+{{{void funcionmoda(int energias[], Datos filas[30], int nenergias)}}}
 
+Esa es la funcion que hemos creado para poder pasar los datos por referencia y hacer los cálculos con ellos. Energias[] son las energias que se han pedido en la funcion main, filas[30] son los datos previamente recogidos y almacenados en vectores del fichero y finalmente nenergias es el numero de energias que se ha introducido previamente.
 
+Dentro de la función se pregunta los meses en los que se desea consultar la moda, que meses y de que año cada mes. También se imprimen todos los datos de los meses introducidos. A partir de ahí se convierten los datos a tipo float y se calcula la moda con ellos, comparandolos y finalmente se imprime el dato de la energía mas usada en el tiempo introducido. 
 
