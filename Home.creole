@@ -20,7 +20,10 @@
    tipo char en la forma de una cadena de caracteres que sea de una dimensión lo suficientemente grande para poder almacenar todos los caracteres de cada 
    fila.
 
-===3.Las distintas fuciones.
+===3.Control de datos.
+Con el control de datos tenemos el recurso de poder abarcar la mayor cantidad de casos y de situaciones para que el programa pueda ser ejecutado con éxito.
+
+===4.Las distintas fuciones.
 ====Función del cálculo de la moda.
 En la función del calculo de la función moda, se pretende llevar a cabo la comparación de los datos que se quieren consultar. Con eso es posible ver la energía que mas se ha sido usada de las pedidas en que mes y en que año. Se lleva a cabo mediante una función de paso por referencia.
  
@@ -29,4 +32,9 @@ En la función del calculo de la función moda, se pretende llevar a cabo la com
 Esa es la funcion que hemos creado para poder pasar los datos por referencia y hacer los cálculos con ellos. Energias[] son las energias que se han pedido en la funcion main, filas[30] son los datos previamente recogidos y almacenados en vectores del fichero y finalmente nenergias es el numero de energias que se ha introducido previamente.
 
 Dentro de la función se pregunta los meses en los que se desea consultar la moda, que meses y de que año cada mes. También se imprimen todos los datos de los meses introducidos. A partir de ahí se convierten los datos a tipo float y se calcula la moda con ellos, comparandolos y finalmente se imprime el dato de la energía mas usada en el tiempo introducido. 
+
+====Función tipo de energía.
+Con la función tipo de energía el usuario podrá tener conocimiento de que energías ha estado generado España en los años 2021 y 2022.
+
+Inicialmente el usuario introducirá que energías quiere consultar, posteriormente podrá elegir entre varias opciones para consultar las energías introducidas. Una de las opciones será el tipo de energía, llamada como la función void funciontipo(int [],int). Con ella podrá saber que energías son renovables y que energías no son renovables, de esta manera el usuario tendrá constancia de que tipo son cada una de ellas y así poder tener repercusión a la hora de querer consultar otro tipo de función de esas energías. 
 
