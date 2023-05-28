@@ -20,10 +20,7 @@
    tipo char en la forma de una cadena de caracteres que sea de una dimensión lo suficientemente grande para poder almacenar todos los caracteres de cada 
    fila.
 
-===3.Control de datos.
-Con el control de datos tenemos el recurso de poder abarcar la mayor cantidad de casos y de situaciones para que el programa pueda ser ejecutado con éxito.
-
-===4.Las distintas fuciones.
+===3.Las distintas fuciones.
 ====Función del cálculo de la moda.
 En la función del calculo de la función moda, se pretende llevar a cabo la comparación de los datos que se quieren consultar. Con eso es posible ver la energía que mas se ha sido usada de las pedidas en que mes y en que año. Se lleva a cabo mediante una función de paso por referencia.
  
@@ -41,4 +38,7 @@ Inicialmente el usuario introducirá que energías quiere consultar, posteriorme
 {{{void funciontipo(int [],int)}}}
 
 Con ella podrá saber que energías son renovables y que energías no son renovables, de esta manera el usuario tendrá constancia de que tipo son cada una de ellas y así poder tener repercusión a la hora de querer consultar otro tipo de función de esas energías. 
+
+===4.Control de datos.
+Con el control de datos tenemos el recurso de poder abarcar la mayor cantidad de casos y de situaciones para que el programa pueda ser ejecutado con éxito.
 
