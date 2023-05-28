@@ -56,5 +56,5 @@ Inicialmente el usuario introducirá que energías quiere consultar, posteriorme
 Con ella podrá saber que energías son renovables y que energías no son renovables, de esta manera el usuario tendrá constancia de que tipo son cada una de ellas y así poder tener repercusión a la hora de querer consultar otro tipo de función de esas energías. 
 
 ===5.Control de datos
-Con el control de datos tenemos el recurso de poder abarcar la mayor cantidad de casos y de situaciones para que el programa pueda ser ejecutado con éxito.
+Con el control de datos tenemos el recurso de poder abarcar la mayor cantidad de casos y de situaciones posibles introducidas por el usuario, de manera que el programa funcione y pueda ser ejecutado con éxito. Los más utilizados son los bucles do-while, if-else y while, entre otros. 
 
