@@ -19,9 +19,25 @@
    a una una fila del documento. Utilizamos typedef para hacer mas simple el manejo de la misma. Dentro de la estructura en sí tendremos una variable 
    tipo char en la forma de una cadena de caracteres que sea de una dimensión lo suficientemente grande para poder almacenar todos los caracteres de cada 
    fila.
+====2.1 Uso de ficheros
+Para poder almacenar los datos en el vector de estructuras necesitaremos usar ficheros. Utilizaremos un fichero que recorra el csv en modo read, y que vaya almacenando cada fila en un una coordenada del vector de estructuras. Es decir, que cuando detecte un salto de línea (\n) cierre la cadena y pase a la siguiente hasta llegar al final del archivo (EOF). 
 
-===3.Las distintas fuciones.
-====Función del cálculo de la moda.
+{{{ filas[i].filasenteras[j]}}}
+
+Donde i es la fila en el csv y j cada caracter de la fila i.
+===3.Opciones para el usuario 
+Una vez almacenados los datos planteamos que funciones va a llevar a cabo nuestro programa. El usuario tendrá 2 opciones, hacer consultas o añadir nuevos datos al csv. Esto será lo rimero que preguntemos. Si lo que quiere hacer es una consulta será llevado al menú de funciones (explicadas en el punto 4).
+Por lo contrario, si quiere añadir datos, se le pedirá que introduzca estos y mediante el modo "a" Añadiremos la nueva energía y sus correspondientes datos al final del csv.
+
+{{{add = fopen("generacion_por_tecnologias_21_22_puntos_simplificado.csv","a"}}}
+
+===4.Las distintas fuciones
+====4.1 Función mostrar datos
+El usuario podrá simplemente consultar datos del archivo. Se le solicitan las energías de las que quiere consultar datos en la main y estas se almacenan en el vector energias[]. Este vector junto al numero de energias y el vector de estructuras serán mandados a la funcionmostrar.
+
+{{{void funcionmostrar(int[],int,Datos filas [30]);}}}
+====4.2 Función cálculo de media
+====4.3Función del cálculo de la moda
 En la función del calculo de la función moda, se pretende llevar a cabo la comparación de los datos que se quieren consultar. Con eso es posible ver la energía que mas se ha sido usada de las pedidas en que mes y en que año. Se lleva a cabo mediante una función de paso por referencia.
  
 {{{void funcionmoda(int energias[], Datos filas[30], int nenergias)}}}
@@ -30,7 +46,7 @@ Esa es la funcion que hemos creado para poder pasar los datos por referencia y h
 
 Dentro de la función se pregunta los meses en los que se desea consultar la moda, que meses y de que año cada mes. También se imprimen todos los datos de los meses introducidos. A partir de ahí se convierten los datos a tipo float y se calcula la moda con ellos, comparandolos y finalmente se imprime el dato de la energía mas usada en el tiempo introducido. 
 
-====Función tipo de energía.
+====4.4Función tipo de energía
 Con la función tipo de energía el usuario podrá tener conocimiento de que energías ha estado generado España en los años 2021 y 2022.
 
 Inicialmente el usuario introducirá que energías quiere consultar, posteriormente podrá elegir entre varias opciones para consultar las energías introducidas. Una de las opciones será el tipo de energía, llamada como la función:
@@ -39,6 +55,6 @@ Inicialmente el usuario introducirá que energías quiere consultar, posteriorme
 
 Con ella podrá saber que energías son renovables y que energías no son renovables, de esta manera el usuario tendrá constancia de que tipo son cada una de ellas y así poder tener repercusión a la hora de querer consultar otro tipo de función de esas energías. 
 
-===4.Control de datos.
+===5.Control de datos
 Con el control de datos tenemos el recurso de poder abarcar la mayor cantidad de casos y de situaciones para que el programa pueda ser ejecutado con éxito.
 
