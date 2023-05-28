@@ -37,6 +37,8 @@ Dentro de la función se pregunta los meses en los que se desea consultar la mod
 Con la función tipo de energía el usuario podrá tener conocimiento de que energías ha estado generado España en los años 2021 y 2022.
 
 Inicialmente el usuario introducirá que energías quiere consultar, posteriormente podrá elegir entre varias opciones para consultar las energías introducidas. Una de las opciones será el tipo de energía, llamada como la función:
+
 {{{void funciontipo(int [],int)}}}
+
 Con ella podrá saber que energías son renovables y que energías no son renovables, de esta manera el usuario tendrá constancia de que tipo son cada una de ellas y así poder tener repercusión a la hora de querer consultar otro tipo de función de esas energías. 
 
