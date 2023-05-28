@@ -36,6 +36,19 @@ Por lo contrario, si quiere añadir datos, se le pedirá que introduzca estos y 
 El usuario podrá simplemente consultar datos del archivo. Se le solicitan las energías de las que quiere consultar datos en la main y estas se almacenan en el vector energias[]. Este vector junto al numero de energias y el vector de estructuras serán mandados a la funcionmostrar.
 
 {{{void funcionmostrar(int[],int,Datos filas [30]);}}}
+
+Una vez e la función el usuario introduce ,para cada energía, el mes y año de los datos que quiere mostrar. Estos se almacenan en el vector mes y en el vector ano. El programa diferencia el año al que corresponde cada dato y en base a eso se cuenta un numero de comas u otro. Para los datos del 2022 se cuentan 12 comas+ el mes ya que a partir de las 12 comas empiezan los datos del año 2022. 
+
+{{{if (ncomas==mes[j]+12)}}}
+
+El programa almacena desde la coma 12+mes hasta la siguiente (13+mes).
+
+{{{	for(k=energias[i]+4,l=1,m=0,ncomas=0;ncomas!=mes[j]+13;l++)}}}
+
+Y para el 2021 se sigue el mismo proceso, pero en vez de 12 es 0 y en vez de 13 es 1.
+
+{{{if (ncomas==mes[j])}}}
+{{{for(k=energias[i]+4,l=1,m=0,ncomas=0;ncomas!=mes[j]+1;l++)}}}
 ====4.2 Función cálculo de media
 ====4.3Función del cálculo de la moda
 En la función del calculo de la función moda, se pretende llevar a cabo la comparación de los datos que se quieren consultar. Con eso es posible ver la energía que mas se ha sido usada de las pedidas en que mes y en que año. Se lleva a cabo mediante una función de paso por referencia.
