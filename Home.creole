@@ -50,6 +50,13 @@ Y para el 2021 se sigue el mismo proceso, pero en vez de 12 es 0 y en vez de 13 
 {{{if (ncomas==mes[j])}}}
 {{{for(k=energias[i]+4,l=1,m=0,ncomas=0;ncomas!=mes[j]+1;l++)}}}
 ====4.2 Función cálculo de media
+La funcion media es una de las opciones que nos proporciona la seleccion de consulta de nuestro programa. En esta se pretende realizar una operacion matematica que proporcione la media de los meses que el usuario decida meter. Esta funcion es llevada a cabo con paso por referencia:
+
+{{{void funcionmoda(int energias[], Datos filas[30], int nenergias)}}}
+
+La finalidad de esta función se asa en la recogida de datos del usuario para realizar la operación matemática deseada. Energias[] es el vector que almacena las energias que el usuario ha decidido introducir en la main, por otro lado Filas[] serian los datos introducidos y recogidos en los vectores de nuestro fichero, por ultimo, nenergias se refiere al numero de energias que el usuario desea consultar.
+
+Esta función realiza una serie de preguntas hacia el usuario para poder recoger los datos. En primer lugar pregunta la cantidad de meses en los que desea consultar la media, con un minimo de dos meses, seguidamente que meses son los que desea consultar y finalmente se realizan los calculos con ellos. Para poder operar con los datos, la funcion debe pasarlos previamente a 'float', al tener los datos ya convertidos, se crea una matriz llamada datos_convertidos con la cual se realiza una suma de los meses introducidos de cada una de las energias, para luego acabar dividiendolo entre la cantidad de meses que ha indicado el usuario (nmeses)
 ====4.3Función del cálculo de la moda
 En la función del calculo de la función moda, se pretende llevar a cabo la comparación de los datos que se quieren consultar. Con eso es posible ver la energía que mas se ha sido usada de las pedidas en que mes y en que año. Se lleva a cabo mediante una función de paso por referencia.
  
